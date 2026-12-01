@@ -12,6 +12,8 @@
 * [계정과 회사구조 이해하기](getting-started/undefined.md)
 * [대시보드](getting-started/dashboard.md)
 * [퀵스캔](getting-started/quick-scan.md)
+* [바코드 스캔 안내](getting-started/barcode-scan.md)
+* [모바일·PDA 사용 안내](getting-started/mobile.md)
 
 ## 입고 <a href="#inbound" id="inbound"></a>
 
