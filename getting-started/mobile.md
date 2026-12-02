@@ -9,7 +9,7 @@
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 시스템 훑어보기          | [대시보드](dashboard.md), [퀵스캔](quick-scan.md)                                                                                                                                              |
 | 입고                | [입고계획](../inbound/plan.md), [가입고](../inbound/pre-inbound.md), [입고(적치)](../inbound/putaway.md)                                                                                          |
-| 출고                | [출고계획](../plan.md), [피킹정보](../picking.md), [가출고](../pre-outbound.md), [출고](../outbound-1.md)                                                                                         |
+| 출고                | [출고계획](../plan.md), [피킹계획](../picking.md), [가출고](../pre-outbound.md), [출고](../outbound-1.md)                                                                                         |
 | 재고                | [기타입출고](../stock/etc-in-out.md), [재고이동](../stock/move.md), [재고실사](../stock/count.md), [재고마감](../stock/close.md), [재고현황](../stock/stock.md), [재고수불부](../stock/history.md), [SN수불](../stock/sn-history.md), [SN관리](../stock/sn-manage.md) |
 
 ***
